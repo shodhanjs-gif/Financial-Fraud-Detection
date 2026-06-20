@@ -1,10 +1,6 @@
 # Explainable AI-Based Real-Time Fraud Detection System
 ### XGBoost + SHAP · Flask API · SQLite/MySQL
 
-> **Authors**: Srushti BS · Sinchana Shetty BN · Monisha P Achar  
-> **Guide**: Ms. Smitha BA, Associate Professor  
-> **Dept**: CSE (Data Science), RNSIT · [BDS502 Project Work]
-
 ---
 
 ## Table of Contents
